@@ -41,6 +41,9 @@ App.use(express.json());
 // 2. Database Connection
  dbconnect();
 
+ App.get("/", (req, res)=> {
+    res.send("Server is running")
+ })
 
 // 3.  Specific Routes
 //route for user

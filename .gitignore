@@ -49,3 +49,7 @@ temp/
 
 # Optional: cloud config (if you keep secrets here)
 config/secrets.json
+
+# git branch -M main
+# git remote add origin https://github.com/Shivangipant40/job-portal-backend.git
+# git push -u origin main
