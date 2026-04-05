@@ -1,8 +1,9 @@
-🎯 Job Portal Web Application
+🎯 Job Portal Backend API
 
-A full-stack Job Portal Web Application that enables users to explore job opportunities and apply directly through the platform. The application is built using a modern frontend and a scalable backend architecture to manage users, job listings, and authentication securely.
+A Node.js and Express.js based backend API for a Job Portal application that allows users to register, authenticate, browse jobs, and apply for job listings.
+This backend handles user authentication, job management, and application tracking using a RESTful architecture.
 
-This project demonstrates full-stack development skills, including frontend development, REST API design, authentication, and database management.
+This project demonstrates backend development skills including API design, authentication, database schema design, and server-side logic.
 
 
 🚀 Features
@@ -14,22 +15,14 @@ JWT-based authentication for protected routes
 MongoDB schemas for storing user and job data
 
 🛠️ Tech Stack
-
-Frontend
-
-React.js (Vite)
-
-Backend
-
+1. Backend:
 Node.js
 Express.js
 
-Database
-
+2. Database:
 MongoDB
 
-Authentication
-
+3. Authentication:
 JSON Web Token (JWT)
 
 
